@@ -17,7 +17,7 @@ int main(int argc, char* argv[]) {
     if (ec) {
         std::cerr << "Error: " << ec.message() << '\n';
         return 1;
-    }
+    }   
 
     for (const auto& entry : entries) {
         if (entry.is_directory) {
@@ -27,6 +27,7 @@ int main(int argc, char* argv[]) {
                       << '\n';
         }
     }
+    std::cout << "hello world" << "\n";
 
     return 0;
 }
