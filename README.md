@@ -2,6 +2,11 @@
 
 A C++20 file explorer. The current skeleton is a command-line program that lists a directory's contents.
 
+## Ideas and Future Goals
+- Customized themes & theme "packs" (files)
+- Add description to different files
+- Able to change icons for different files (use windows defaults if user doesn't have custom icon)
+
 ## Layout
 
 ```
