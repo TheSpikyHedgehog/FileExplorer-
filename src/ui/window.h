@@ -7,11 +7,11 @@
 
 #include <QMainWindow>
 
-class window : public QMainWindow{
+class MainWindow : public QMainWindow{
     Q_OBJECT
 
 public:
-    explicit window(QWidget* parent = nullptr);
+    explicit MainWindow(QWidget* parent = nullptr);
 
 private:
     void createMenus();
