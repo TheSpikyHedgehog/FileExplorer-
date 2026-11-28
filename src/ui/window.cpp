@@ -4,18 +4,26 @@
 
 #include "window.h"
 #include "version.h"
-
 #include <QString>
+#include <QMenu>
+#include <QMenuBar>
+#include <QAction>
+#include <QMessageBox>
+
+
 
 MainWindow::MainWindow(QWidget* parent) : QMainWindow(parent) {
     setWindowTitle("File Explorer+");
-    resize(750, 500);
+    resize(750, 550);
+
     createMenus();
     createToolBars();
 }
 
 void MainWindow::createMenus() {
-    // TODO: File, Edit, View, Help menus (Phase 1 in docs/PLAN.md)
+    QMenu* fileMenu = menuBar()->addMenu("File");
+
+
 }
 
 void MainWindow::createToolBars() {
