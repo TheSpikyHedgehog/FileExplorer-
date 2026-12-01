@@ -5,7 +5,11 @@
 #ifndef FILEEXPLORERPLUS_WINDOW_H
 #define FILEEXPLORERPLUS_WINDOW_H
 
+#include <QApplication>
 #include <QMainWindow>
+#include <QLineEdit>
+
+class QVBoxLayout;
 
 class MainWindow : public QMainWindow{
     Q_OBJECT
@@ -15,8 +19,14 @@ public:
 
 
 private:
+    QMenuBar* m_menuBar = nullptr;
+    QWidget* m_topArea = nullptr;
+    QVBoxLayout* m_topLayout = nullptr;
+    QLineEdit* m_pathBar = nullptr;
     void createMenus();
     void createToolBars();
+
+
 
 };
 
